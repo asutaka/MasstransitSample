@@ -1,0 +1,100 @@
+version: '3.8'
+
+services:
+  # RabbitMQ Message Broker
+  rabbitmq:
+    image: rabbitmq:3-management
+    container_name: masstransit-rabbitmq
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    environment:
+      RABBITMQ_DEFAULT_USER: guest
+      RABBITMQ_DEFAULT_PASS: guest
+    volumes:
+      - rabbitmq_data:/var/lib/rabbitmq
+    networks:
+      - masstransit-network
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "ping"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+
+  # API Service
+  api:
+    build:
+      context: .
+      dockerfile: MassTransitSample.API/Dockerfile
+    container_name: masstransit-api
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Docker
+      - ASPNETCORE_URLS=http://+:5000
+      - RabbitMQ__Host=rabbitmq
+      - GrpcSettings__WorkerEndpoint=http://worker:5002
+    ports:
+      - "5000:5000"
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+      worker:
+        condition: service_started
+    networks:
+      - masstransit-network
+    restart: unless-stopped
+
+  # Worker Service (gRPC Server + Saga)
+  worker:
+    build:
+      context: .
+      dockerfile: MassTransitSample.Worker/Dockerfile
+    container_name: masstransit-worker
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Docker
+      - RabbitMQ__Host=rabbitmq
+    ports:
+      - "5002:5002"
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+    networks:
+      - masstransit-network
+    restart: unless-stopped
+
+  # Email Service
+  emailservice:
+    build:
+      context: .
+      dockerfile: MassTransitSample.EmailService/Dockerfile
+    container_name: masstransit-emailservice
+    environment:
+      - DOTNET_ENVIRONMENT=Docker
+      - RabbitMQ__Host=rabbitmq
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+    networks:
+      - masstransit-network
+    restart: unless-stopped
+
+  # Nginx Reverse Proxy
+  nginx:
+    build:
+      context: ./nginx
+      dockerfile: Dockerfile
+    container_name: masstransit-nginx
+    ports:
+      - "8080:80"
+    depends_on:
+      - api
+      - worker
+    networks:
+      - masstransit-network
+    restart: unless-stopped
+
+networks:
+  masstransit-network:
+    driver: bridge
+
+volumes:
+  rabbitmq_data:

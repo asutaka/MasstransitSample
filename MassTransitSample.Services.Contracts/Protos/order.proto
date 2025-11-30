@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+option csharp_namespace = "MassTransitSample.Services.Contracts.Protos";
+
+package order;
+
+service OrderService {
+  rpc GetOrder (GetOrderRequest) returns (GetOrderResponse);
+}
+
+message GetOrderRequest {
+  string order_id = 1;
+}
+
+message GetOrderResponse {
+  string order_id = 1;
+  string order_number = 2;
+  double amount = 3;
+  string status = 4;
+  string message = 5;
+  string approved_by = 6;
+  string payment_reference = 7;
+  string cancel_reason = 8;
+}

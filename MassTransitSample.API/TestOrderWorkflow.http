@@ -1,0 +1,120 @@
+### MassTransit Saga Workflow Test
+### Đảm bảo Worker đang chạy trước khi test
+### Port có thể khác nhau, điều chỉnh theo output của dotnet run
+
+@HostAddress = http://localhost:5085
+@ContentType = application/json
+
+### ==========================================
+### BƯỚC 1: Tạo đơn hàng mới (Submit Order)
+### ==========================================
+POST {{HostAddress}}/orders
+Content-Type: {{ContentType}}
+
+{
+  "orderNumber": "SO-1002",
+  "amount": 150000
+}
+
+### Response sẽ trả về orderId, copy OrderId này để dùng ở các bước sau
+### Ví dụ: {"orderId": "123e4567-e89b-12d3-a456-426614174000"}
+
+### ==========================================
+### BƯỚC 1.5: Kiểm tra trạng thái đơn hàng (Get Order Status)
+### ==========================================
+### Thay {orderId} bằng OrderId từ bước 1
+GET {{HostAddress}}/orders/87f37dc5-6c66-4a50-8656-0e7ecf47ef75
+Content-Type: {{ContentType}}
+
+
+
+### ==========================================
+### BƯỚC 2: Duyệt đơn hàng (Approve Order)
+### ==========================================
+### Thay {orderId} bằng OrderId từ bước 1
+POST {{HostAddress}}/orders/51364e2c-aaae-42ed-bb16-845418cd56a7/approve
+Content-Type: {{ContentType}}
+
+{
+  "approvedBy": "admin"
+}
+
+### ==========================================
+### BƯỚC 3: Thanh toán đơn hàng (Complete Payment)
+### ==========================================
+### Thay {orderId} bằng OrderId từ bước 1
+POST {{HostAddress}}/orders/35dc6562-5428-4c03-b551-bdd6809842e3/pay
+Content-Type: {{ContentType}}
+
+{
+  "amount": 150000,
+  "paymentReference": "PAY-123456"
+}
+
+### ==========================================
+### BƯỚC 4: Gửi thông báo cho khách hàng (Notify Customer)
+### ==========================================
+### Thay {orderId} bằng OrderId từ bước 1
+POST {{HostAddress}}/orders/35dc6562-5428-4c03-b551-bdd6809842e3/notify
+Content-Type: {{ContentType}}
+
+{
+  "channel": "email",
+  "message": "Đơn hàng của bạn đã được thanh toán thành công!"
+}
+
+### ==========================================
+### TẤT CẢ CÁC BƯỚC TRONG 1 LUỒNG HOÀN CHỈNH (Copy toàn bộ và thay {orderId})
+### ==========================================
+
+### Bước 1: Tạo đơn
+# @name createOrder
+POST {{HostAddress}}/orders
+Content-Type: {{ContentType}}
+
+{
+  "orderNumber": "SO-1001",
+  "amount": 150000
+}
+
+### Lấy OrderId từ response trên, ví dụ: 123e4567-e89b-12d3-a456-426614174000
+### Sau đó thay {orderId} ở các bước dưới
+
+### Bước 2: Duyệt đơn
+POST {{HostAddress}}/orders/1380cc21-b61c-401f-ab56-7d1b4b2769e8/approve
+Content-Type: {{ContentType}}
+
+{
+  "approvedBy": "admin"
+}
+
+### Bước 3: Thanh toán
+POST {{HostAddress}}/orders/1380cc21-b61c-401f-ab56-7d1b4b2769e8/pay
+Content-Type: {{ContentType}}
+
+{
+  "amount": 150000,
+  "paymentReference": "PAY-123456"
+}
+
+### Bước 4: Thông báo
+POST {{HostAddress}}/orders/1380cc21-b61c-401f-ab56-7d1b4b2769e8/notify
+Content-Type: {{ContentType}}
+
+{
+  "channel": "email",
+  "message": "Đơn hàng của bạn đã được thanh toán thành công!"
+}
+
+### ==========================================
+### TEST HỦY ĐƠN HÀNG (Cancel Order)
+### ==========================================
+### Chỉ hủy được khi đơn ở trạng thái Submitted hoặc Approved
+### Thay {orderId} bằng OrderId từ bước 1
+POST {{HostAddress}}/orders/1380cc21-b61c-401f-ab56-7d1b4b2769e8/cancel
+Content-Type: {{ContentType}}
+
+{
+  "reason": "Khách hàng yêu cầu hủy"
+}
+

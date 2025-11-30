@@ -1,0 +1,120 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\asutaka\\Desktop\\folder\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6A5A9491-3EFA-4A62-9DE8-8906CC7A0D3F}|MassTransitSample.Worker\\MassTransitSample.Worker.csproj|c:\\users\\asutaka\\desktop\\folder\\masstransitsample.worker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A5A9491-3EFA-4A62-9DE8-8906CC7A0D3F}|MassTransitSample.Worker\\MassTransitSample.Worker.csproj|solutionrelative:masstransitsample.worker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9901D48F-AB39-4516-B9FA-01D97EAD7146}|MassTransitSample.EmailService\\MassTransitSample.EmailService.csproj|c:\\users\\asutaka\\desktop\\folder\\masstransitsample.emailservice\\consumers\\emailconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9901D48F-AB39-4516-B9FA-01D97EAD7146}|MassTransitSample.EmailService\\MassTransitSample.EmailService.csproj|solutionrelative:masstransitsample.emailservice\\consumers\\emailconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9901D48F-AB39-4516-B9FA-01D97EAD7146}|MassTransitSample.EmailService\\MassTransitSample.EmailService.csproj|c:\\users\\asutaka\\desktop\\folder\\masstransitsample.emailservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9901D48F-AB39-4516-B9FA-01D97EAD7146}|MassTransitSample.EmailService\\MassTransitSample.EmailService.csproj|solutionrelative:masstransitsample.emailservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0842BDC0-4327-4DCE-A7AF-D51D04ED2561}|MassTransitSample.API\\MassTransitSample.API.csproj|c:\\users\\asutaka\\desktop\\folder\\masstransitsample.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0842BDC0-4327-4DCE-A7AF-D51D04ED2561}|MassTransitSample.API\\MassTransitSample.API.csproj|solutionrelative:masstransitsample.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0842BDC0-4327-4DCE-A7AF-D51D04ED2561}|MassTransitSample.API\\MassTransitSample.API.csproj|c:\\users\\asutaka\\desktop\\folder\\masstransitsample.api\\obj\\debug\\net9.0\\ordergrpc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0842BDC0-4327-4DCE-A7AF-D51D04ED2561}|MassTransitSample.API\\MassTransitSample.API.csproj|solutionrelative:masstransitsample.api\\obj\\debug\\net9.0\\ordergrpc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\asutaka\\Desktop\\folder\\MassTransitSample.EmailService\\Program.cs",
+              "RelativeDocumentMoniker": "MassTransitSample.EmailService\\Program.cs",
+              "ToolTip": "C:\\Users\\asutaka\\Desktop\\folder\\MassTransitSample.EmailService\\Program.cs",
+              "RelativeToolTip": "MassTransitSample.EmailService\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T05:57:55.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmailConsumer.cs",
+              "DocumentMoniker": "C:\\Users\\asutaka\\Desktop\\folder\\MassTransitSample.EmailService\\Consumers\\EmailConsumer.cs",
+              "RelativeDocumentMoniker": "MassTransitSample.EmailService\\Consumers\\EmailConsumer.cs",
+              "ToolTip": "C:\\Users\\asutaka\\Desktop\\folder\\MassTransitSample.EmailService\\Consumers\\EmailConsumer.cs",
+              "RelativeToolTip": "MassTransitSample.EmailService\\Consumers\\EmailConsumer.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwCAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T05:55:21.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\asutaka\\Desktop\\folder\\MassTransitSample.Worker\\Program.cs",
+              "RelativeDocumentMoniker": "MassTransitSample.Worker\\Program.cs",
+              "ToolTip": "C:\\Users\\asutaka\\Desktop\\folder\\MassTransitSample.Worker\\Program.cs",
+              "RelativeToolTip": "MassTransitSample.Worker\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T05:08:35.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderGrpc.cs",
+              "DocumentMoniker": "C:\\Users\\asutaka\\Desktop\\folder\\MassTransitSample.API\\obj\\Debug\\net9.0\\OrderGrpc.cs",
+              "RelativeDocumentMoniker": "MassTransitSample.API\\obj\\Debug\\net9.0\\OrderGrpc.cs",
+              "ToolTip": "C:\\Users\\asutaka\\Desktop\\folder\\MassTransitSample.API\\obj\\Debug\\net9.0\\OrderGrpc.cs",
+              "RelativeToolTip": "MassTransitSample.API\\obj\\Debug\\net9.0\\OrderGrpc.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwG8AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T04:48:55.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\asutaka\\Desktop\\folder\\MassTransitSample.API\\Program.cs",
+              "RelativeDocumentMoniker": "MassTransitSample.API\\Program.cs",
+              "ToolTip": "C:\\Users\\asutaka\\Desktop\\folder\\MassTransitSample.API\\Program.cs",
+              "RelativeToolTip": "MassTransitSample.API\\Program.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAAAG8AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T04:48:37.222Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

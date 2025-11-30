@@ -1,0 +1,6 @@
+@MassTransitSample.API_HostAddress = http://localhost:5085
+
+GET {{MassTransitSample.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

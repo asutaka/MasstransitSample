@@ -1,0 +1,12 @@
+C:\Users\asutaka\Desktop\folder\MassTransitSample.Services.Contracts\obj\Debug\net9.0\MassTransitSample.Services.Contracts.csproj.AssemblyReference.cache
+C:\Users\asutaka\Desktop\folder\MassTransitSample.Services.Contracts\obj\Debug\net9.0\MassTransitSample.Services.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\asutaka\Desktop\folder\MassTransitSample.Services.Contracts\bin\Debug\net9.0\MassTransitSample.Services.Contracts.deps.json
+C:\Users\asutaka\Desktop\folder\MassTransitSample.Services.Contracts\bin\Debug\net9.0\MassTransitSample.Services.Contracts.dll
+C:\Users\asutaka\Desktop\folder\MassTransitSample.Services.Contracts\bin\Debug\net9.0\MassTransitSample.Services.Contracts.pdb
+C:\Users\asutaka\Desktop\folder\MassTransitSample.Services.Contracts\obj\Debug\net9.0\MassTransitSample.Services.Contracts.AssemblyInfoInputs.cache
+C:\Users\asutaka\Desktop\folder\MassTransitSample.Services.Contracts\obj\Debug\net9.0\MassTransitSample.Services.Contracts.AssemblyInfo.cs
+C:\Users\asutaka\Desktop\folder\MassTransitSample.Services.Contracts\obj\Debug\net9.0\MassTransitSample.Services.Contracts.csproj.CoreCompileInputs.cache
+C:\Users\asutaka\Desktop\folder\MassTransitSample.Services.Contracts\obj\Debug\net9.0\MassTransitSample.Services.Contracts.dll
+C:\Users\asutaka\Desktop\folder\MassTransitSample.Services.Contracts\obj\Debug\net9.0\refint\MassTransitSample.Services.Contracts.dll
+C:\Users\asutaka\Desktop\folder\MassTransitSample.Services.Contracts\obj\Debug\net9.0\MassTransitSample.Services.Contracts.pdb
+C:\Users\asutaka\Desktop\folder\MassTransitSample.Services.Contracts\obj\Debug\net9.0\ref\MassTransitSample.Services.Contracts.dll

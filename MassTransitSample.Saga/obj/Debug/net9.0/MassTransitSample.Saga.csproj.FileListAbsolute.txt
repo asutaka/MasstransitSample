@@ -1,0 +1,15 @@
+C:\Users\asutaka\Desktop\folder\MassTransitSample.Saga\obj\Debug\net9.0\MassTransitSample.Saga.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\asutaka\Desktop\folder\MassTransitSample.Saga\obj\Debug\net9.0\MassTransitSample.Saga.AssemblyInfoInputs.cache
+C:\Users\asutaka\Desktop\folder\MassTransitSample.Saga\obj\Debug\net9.0\MassTransitSample.Saga.AssemblyInfo.cs
+C:\Users\asutaka\Desktop\folder\MassTransitSample.Saga\obj\Debug\net9.0\MassTransitSample.Saga.csproj.CoreCompileInputs.cache
+C:\Users\asutaka\Desktop\folder\MassTransitSample.Saga\obj\Debug\net9.0\MassTransitSample.Saga.csproj.AssemblyReference.cache
+C:\Users\asutaka\Desktop\folder\MassTransitSample.Saga\bin\Debug\net9.0\MassTransitSample.Saga.deps.json
+C:\Users\asutaka\Desktop\folder\MassTransitSample.Saga\bin\Debug\net9.0\MassTransitSample.Saga.dll
+C:\Users\asutaka\Desktop\folder\MassTransitSample.Saga\bin\Debug\net9.0\MassTransitSample.Saga.pdb
+C:\Users\asutaka\Desktop\folder\MassTransitSample.Saga\obj\Debug\net9.0\MassTransitSample.Saga.dll
+C:\Users\asutaka\Desktop\folder\MassTransitSample.Saga\obj\Debug\net9.0\refint\MassTransitSample.Saga.dll
+C:\Users\asutaka\Desktop\folder\MassTransitSample.Saga\obj\Debug\net9.0\MassTransitSample.Saga.pdb
+C:\Users\asutaka\Desktop\folder\MassTransitSample.Saga\obj\Debug\net9.0\ref\MassTransitSample.Saga.dll
+C:\Users\asutaka\Desktop\folder\MassTransitSample.Saga\bin\Debug\net9.0\MassTransitSample.Services.Contracts.dll
+C:\Users\asutaka\Desktop\folder\MassTransitSample.Saga\bin\Debug\net9.0\MassTransitSample.Services.Contracts.pdb
+C:\Users\asutaka\Desktop\folder\MassTransitSample.Saga\obj\Debug\net9.0\MassTran.8EAF1981.Up2Date
