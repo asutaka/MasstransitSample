@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MassTransitSample.Services.Contracts")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b802c2cc66b327dcf3a4814c849586403e4238f4")]
 [assembly: System.Reflection.AssemblyProductAttribute("MassTransitSample.Services.Contracts")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MassTransitSample.Services.Contracts")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

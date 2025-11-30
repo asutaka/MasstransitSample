@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\asutaka\\Desktop\\folder\\MassTransitSample.EmailService\\MassTransitSample.EmailService.csproj": {}
+    "E:\\Data\\MasstransitSample\\MassTransitSample.EmailService\\MassTransitSample.EmailService.csproj": {}
   },
   "projects": {
-    "C:\\Users\\asutaka\\Desktop\\folder\\MassTransitSample.EmailService\\MassTransitSample.EmailService.csproj": {
+    "E:\\Data\\MasstransitSample\\MassTransitSample.EmailService\\MassTransitSample.EmailService.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\asutaka\\Desktop\\folder\\MassTransitSample.EmailService\\MassTransitSample.EmailService.csproj",
+        "projectUniqueName": "E:\\Data\\MasstransitSample\\MassTransitSample.EmailService\\MassTransitSample.EmailService.csproj",
         "projectName": "MassTransitSample.EmailService",
-        "projectPath": "C:\\Users\\asutaka\\Desktop\\folder\\MassTransitSample.EmailService\\MassTransitSample.EmailService.csproj",
+        "projectPath": "E:\\Data\\MasstransitSample\\MassTransitSample.EmailService\\MassTransitSample.EmailService.csproj",
         "packagesPath": "C:\\Users\\asutaka\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\asutaka\\Desktop\\folder\\MassTransitSample.EmailService\\obj\\",
+        "outputPath": "E:\\Data\\MasstransitSample\\MassTransitSample.EmailService\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -32,8 +32,8 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "C:\\Users\\asutaka\\Desktop\\folder\\MassTransitSample.Services.Contracts\\MassTransitSample.Services.Contracts.csproj": {
-                "projectPath": "C:\\Users\\asutaka\\Desktop\\folder\\MassTransitSample.Services.Contracts\\MassTransitSample.Services.Contracts.csproj"
+              "E:\\Data\\MasstransitSample\\MassTransitSample.Services.Contracts\\MassTransitSample.Services.Contracts.csproj": {
+                "projectPath": "E:\\Data\\MasstransitSample\\MassTransitSample.Services.Contracts\\MassTransitSample.Services.Contracts.csproj"
               }
             }
           }
@@ -87,14 +87,14 @@
         }
       }
     },
-    "C:\\Users\\asutaka\\Desktop\\folder\\MassTransitSample.Services.Contracts\\MassTransitSample.Services.Contracts.csproj": {
+    "E:\\Data\\MasstransitSample\\MassTransitSample.Services.Contracts\\MassTransitSample.Services.Contracts.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\asutaka\\Desktop\\folder\\MassTransitSample.Services.Contracts\\MassTransitSample.Services.Contracts.csproj",
+        "projectUniqueName": "E:\\Data\\MasstransitSample\\MassTransitSample.Services.Contracts\\MassTransitSample.Services.Contracts.csproj",
         "projectName": "MassTransitSample.Services.Contracts",
-        "projectPath": "C:\\Users\\asutaka\\Desktop\\folder\\MassTransitSample.Services.Contracts\\MassTransitSample.Services.Contracts.csproj",
+        "projectPath": "E:\\Data\\MasstransitSample\\MassTransitSample.Services.Contracts\\MassTransitSample.Services.Contracts.csproj",
         "packagesPath": "C:\\Users\\asutaka\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\asutaka\\Desktop\\folder\\MassTransitSample.Services.Contracts\\obj\\",
+        "outputPath": "E:\\Data\\MasstransitSample\\MassTransitSample.Services.Contracts\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

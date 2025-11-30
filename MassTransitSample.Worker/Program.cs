@@ -15,7 +15,7 @@ builder.Services.AddGrpc();
 builder.Services.AddMassTransit(x =>
 {
     x.AddSagaStateMachine<OrderStateMachine, OrderState>()
-        .InMemoryRepository();
+        .InMemoryRepository(); 
 
     x.UsingRabbitMq((context, cfg) =>
     {

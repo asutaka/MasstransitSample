@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "yObzdLIR0wg=",
+  "dgSpecHash": "hUWa54pHiZI=",
   "success": true,
-  "projectFilePath": "C:\\Users\\asutaka\\Desktop\\folder\\MassTransitSample.Worker\\MassTransitSample.Worker.csproj",
+  "projectFilePath": "E:\\Data\\MasstransitSample\\MassTransitSample.Worker\\MassTransitSample.Worker.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\asutaka\\.nuget\\packages\\automatonymous\\5.1.3\\automatonymous.5.1.3.nupkg.sha512",
     "C:\\Users\\asutaka\\.nuget\\packages\\google.protobuf\\3.33.1\\google.protobuf.3.33.1.nupkg.sha512",

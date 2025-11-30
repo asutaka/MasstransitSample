@@ -1622,11 +1622,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\asutaka\\Desktop\\folder\\MassTransitSample.API\\MassTransitSample.API.csproj",
+      "projectUniqueName": "E:\\Data\\MasstransitSample\\MassTransitSample.API\\MassTransitSample.API.csproj",
       "projectName": "MassTransitSample.API",
-      "projectPath": "C:\\Users\\asutaka\\Desktop\\folder\\MassTransitSample.API\\MassTransitSample.API.csproj",
+      "projectPath": "E:\\Data\\MasstransitSample\\MassTransitSample.API\\MassTransitSample.API.csproj",
       "packagesPath": "C:\\Users\\asutaka\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\asutaka\\Desktop\\folder\\MassTransitSample.API\\obj\\",
+      "outputPath": "E:\\Data\\MasstransitSample\\MassTransitSample.API\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -1647,8 +1647,8 @@
         "net9.0": {
           "targetAlias": "net9.0",
           "projectReferences": {
-            "C:\\Users\\asutaka\\Desktop\\folder\\MassTransitSample.Saga\\MassTransitSample.Saga.csproj": {
-              "projectPath": "C:\\Users\\asutaka\\Desktop\\folder\\MassTransitSample.Saga\\MassTransitSample.Saga.csproj"
+            "E:\\Data\\MasstransitSample\\MassTransitSample.Saga\\MassTransitSample.Saga.csproj": {
+              "projectPath": "E:\\Data\\MasstransitSample\\MassTransitSample.Saga\\MassTransitSample.Saga.csproj"
             }
           }
         }
